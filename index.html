@@ -1,36 +1,499 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ritesh Yadav — AI & Software Developer</title>
-<meta name="description" content="Ritesh Yadav's portfolio: AI, machine learning, software projects and problem solving.">
-<meta name="theme-color" content="#0a0d14"><meta property="og:title" content="RITX — Ritesh Yadav"><meta property="og:description" content="Building intelligent digital experiences. Explore my work, skills and learning journey."><meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.14.0/devicon.min.css" />
+  <title>Ritesh Yadav</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="A Simple & Clean Portfolio" />
 </head>
+
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="header"><div class="nav shell"><a class="brand" href="#home" aria-label="RITX home"><span class="brand-mark">R<span>·</span></span> RITX<span class="accent">.</span></a><nav id="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#lab">AI Lab</a><a href="#contact">Contact</a></nav><div class="nav-tools"><button class="key-button" id="command-open" title="Open command menu" aria-label="Open command menu">⌘ K</button><button id="theme" class="icon-btn" aria-label="Switch to light theme" title="Toggle theme">☼</button><button id="menu" class="icon-btn menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰</button><button class="button small primary" data-resume>Résumé <span>↗</span></button></div></div><div class="progress" id="progress"></div></header>
-<main id="main">
-<section id="home" class="hero shell">
-<div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> B.TECH IT · INDIA</div><h1>Building <span class="gradient-text">intelligent</span><br>digital experiences<span class="accent">.</span></h1><p class="hero-sub">Hey, I'm <strong>Ritesh Yadav.</strong> I explore artificial intelligence, build software for real-world problems, and turn ideas into things people can use.</p><div class="hero-actions"><a href="#work" class="button primary">Explore my work <span>↘</span></a><button class="button secondary" data-resume>View résumé <span>↗</span></button></div><div class="hero-social"><a href="https://github.com/riteshyadav-345" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/ritesh-yadav-345x" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:ritesh7107@gmail.com">Email ↗</a></div></div>
-<div class="hero-art"><canvas id="network" aria-hidden="true"></canvas><div class="portrait-frame"><div class="portrait-top"><span><i></i> RITX / PROFILE</span><span>01</span></div><img src="assets/profile.jpg" alt="Portrait of Ritesh Yadav" width="385" height="490"><div class="portrait-bottom"><div><strong>Ritesh Yadav</strong><small>AI · Software · Problem solving</small></div><span class="signal">✳</span></div></div><div class="float-tag"><span class="code-symbol">&lt;/&gt;</span> Always learning.</div></div>
-<div class="hero-foot"><a href="#work">SCROLL TO EXPLORE <span>↓</span></a><span>DESIGNING WITH PURPOSE. BUILDING WITH CURIOSITY.</span></div>
+  <div class="motioverse-bg" aria-hidden="true"><canvas id="neural-canvas"></canvas></div>
+  <header class="main-header">
+    <div class="main-header__logo-container">
+      <div class="main-header__logo-img-cont">
+        <img
+          src="assets/codeman.jpg"
+          alt="logo Image" class="main-header__logo-img" />
+      </div>
+      <h4 class="main-header__logo-text">Ritesh Yadav</h4>
+    </div>
+    <!-- Card moved to home-hero section below -->
+    <nav class="main-header__navigation">
+      <ul class="main-header__navigation-links">
+        <li class="main-header__navigation-link"><a href="./index.html"> Home </a></li>
+        <li class="main-header__navigation-link"><a href="./index.html#about"> About </a></li>
+        <li class="main-header__navigation-link"><a href="./index.html#projects"> Projects </a></li>
+        <li class="main-header__navigation-link"><a href="./index.html#certifications"> Certifications </a></li>
+        <li class="main-header__navigation-link"><a href="./index.html#contact"> Contact </a></li>
+      </ul>
+    </nav>
+    <button type="button" class="main-header__sm-scr-nav-btn" aria-label="Open navigation" aria-expanded="false">
+      <div class="main-header__sm-scr-nav-btn-line"></div>
+      <div class="main-header__sm-scr-nav-btn-line"></div></button>
+    <div class="main-header__sm-menu">
+      <button class="main-header__sm-menu-close" aria-label="Close navigation">×</button>
+      <ul class="main-header__sm-menu-links">
+        <li>
+          <a class="main-header__sm-menu-link main-header__sm-menu-link--1" href="#home-hero">Home</a>
+        </li>
+
+        <li>
+          <a class="main-header__sm-menu-link main-header__sm-menu-link--2" href="#about">About</a>
+        </li>
+        <li>
+          <a class="main-header__sm-menu-link main-header__sm-menu-link--3" href="#projects">Projects</a>
+        </li>
+        <li>
+          <a class="main-header__sm-menu-link" href="#certifications">Certifications</a></li><li><a class="main-header__sm-menu-link main-header__sm-menu-link--4" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+    <!-- <button class="btn btn-theme btn-sm">Download CV</button> -->
+  </header>
+
+  <!--Remove or Comment out this theme selector code when you are done with choosing the right color for your theme so this color selector don't appear when you host the site online-->
+  <div class="themeClrSelector">
+    <input aria-label="Select theme accent color" type="color" value="#60dff0" class="themeClrSelector__input" />
+    <img alt="theme color tester" src="https://img.icons8.com/fluent/48/000000/rgb-circle-1.png"
+      class="themeClrSelector__img" />
+  </div>
+  <!---->
+
+  <section id="home-hero" class="home-hero">
+    <div class="home-hero__content">
+      <div class="home-hero__info">
+        <h1 class="heading-primary home-hero__heading-primary">
+          <span class="heading-primary__sm"> Hello 👋</span>
+          <span class="heading-primary__main">
+            I'm Ritesh Yadav! <span id="typewriter" class="typewriter-highlight"></span><span class="typewriter-cursor">|</span> <span class="home-hero__subtitle">Building Awesome Webapps And Websites That Powers The Internet</span>
+          </span>
+        </h1>
+        <a href="#projects" class="btn btn-theme home-hero__btn-theme">Projects</a>
+        <a href="#contact" class="btn btn-inv home-hero__btn-theme">Contact</a>
+
+          <!-- Connections buttons -->
+         <div class="home-hero__connections"> 
+          <!-- <a href="https://www.linkedin.com/in/ritesh-yadav-345x" target="_blank" rel="noopener noreferrer">
+             <i class="fab fa-linkedin"></i> linkedin.com/in/janedoe
+          </a>  -->
+          <a href="https://www.linkedin.com/in/ritesh-yadav-345x" target="_blank" rel="noopener noreferrer" class="connection-btn" title="LinkedIn">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" />
+          </a>
+          <a href="https://github.com/riteshyadav-345" target="_blank" rel="noopener noreferrer" class="connection-btn" title="GitHub">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" />
+          </a>
+          <a href="mailto:ritesh7107@gmail.com" class="connection-btn" title="Email">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/maildotru.svg" alt="Mail" />
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="home-hero__card-area">
+      <div class="home-hero__card">
+        <div class="home-hero__card-title">❕RitsXcode❕</div>
+        <div class="home-hero__card-text">
+          <pre class="card-code-text">
+<span class="card-keyword">always:</span>
+<span class="card-keyword">try</span>{
+  your best and;
+  <span class="card-keyword">do</span>{
+    what you need to do;
+  }<span class="card-keyword">while</span>(you still have the time);
+  <span class="card-keyword">for</span> (opportunity; comes; only once) {
+    so grab the chance;
+  }
+  <span class="card-keyword">if</span>(you fail)
+    <span class="card-keyword">throw</span> "all your worries";
+}<span class="card-keyword">catch</span>(yourself) {
+  every time you fail;
+  and you know to whom
+  you should go to always;
+}
+          </pre>
+  
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about main-section">
+    <div class="main-container">
+      <h2 class="heading-secondary about-heading-cool">
+        <span class="about-heading-main">About <span class="about-heading-emoji">👨🏻‍💻</span></span>
+        <span class="about-heading-sub">Who am I? A coder, a creator, a coffee-powered dreamer.</span>
+      </h2>
+      <div class="main-section__content">
+        <div class="about__info">
+          <div class="about__main-info">
+            <!-- Add your profile photo here -->
+          <div class="about__profile-photo">
+            <img src="assets/profile.jpg" alt="Ritesh Yadav Profile Photo" class="about__img" />
+          </div>
+
+            <h3 class="heading-quaternary about__heading-quaternary">
+              My Story
+            </h3>
+            <p class="text-primary about__text-primary">
+              <span>
+             Hi! I'm Ritesh Yadav, a passionate web developer with a love for creating amazing digital experiences. 
+             My journey in programming started with curiosity about how websites work, 
+             and it quickly evolved into a full-blown passion for building interactive and user-friendly applications.   
+              </span>
+              <span>
+                I specialize in front-end development with expertise in HTML, CSS, JavaScript, and React.
+                 I enjoy the process of turning ideas into reality through clean, efficient code. 
+                 Whether it's building responsive websites, interactive web applications, or solving complex programming challenges, 
+                 I'm always excited to take on new projects.
+              </span>
+              <!-- <span>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Error, aliquid! Itaque corrupti magnam fugiat mollitia labore
+                magni saepe veritatis voluptatum alias fugit. Explicabo
+                ducimus sequi aut corporis odio repellendus? Lorem ipsum dolor
+                sit amet
+              </span> -->
+            </p>
+            <!-- <button class="btn btn-theme about__btn-theme">Projects</button> -->
+          </div>
+          <div class="about__skill-info">
+            <h3 class="heading-quaternary about__heading-quaternary">
+              My Skills
+            </h3>
+            <ul class="about__skills">
+              <li class="about__skill">html</li>
+              <li class="about__skill">css</li>
+              <li class="about__skill">javascript</li>
+              <li class="about__skill">react</li>
+              <li class="about__skill">node</li>
+              <li class="about__skill">github</li>
+              <li class="about__skill">vscode</li>
+              <li class="about__skill">linux</li>
+              <li class="about__skill">react</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Education -->
+
+<!-- 
+<section id="education" class="education main-section">
+  <div class="main-container">
+    <h2 class="heading-secondary education-heading-cool">
+      <span class="education-heading-main">Education <span class="education-heading-emoji">🎓</span></span>
+      <span class="education-heading-sub">A quick look at my academic journey</span>
+    </h2>
+    <div class="education-timeline">
+      <div class="education-timeline-bar"></div>
+      <div class="education-item left">
+        <div class="education-icon" style="background:linear-gradient(135deg,#1da1f2 60%,#6dd5ed 100%);">
+          <i class="devicon-python-plain"></i>
+        </div>
+        <div class="education-card">
+          <div class="edu-level">Class 12<sup>th</sup></div>
+          <div class="edu-details">
+            <span class="edu-school">Your School Name (CBSE)</span>
+            <span class="edu-year">2023</span>
+            <span class="edu-marks">Marks: 92%</span>
+          </div>
+        </div>
+      </div>
+      <div class="education-item right">
+        <div class="education-icon" style="background:linear-gradient(135deg,#43b078 60%,#8bd7d2 100%);">
+          <i class="devicon-html5-plain"></i>
+        </div>
+        <div class="education-card">
+          <div class="edu-level">Class 10<sup>th</sup></div>
+          <div class="edu-details">
+            <span class="edu-school">Your School Name (CBSE)</span>
+            <span class="edu-year">2021</span>
+            <span class="edu-marks">Marks: 89%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="section shell" id="work"><div class="section-heading"><div><span class="kicker">01 / SELECTED WORK</span><h2>Ideas into <em>impact.</em></h2></div><p>Real projects, practical questions, and a growing curiosity for intelligent systems.</p></div><div class="filters" id="filters" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="ai" aria-pressed="false">AI / ML</button><button class="filter" data-filter="web" aria-pressed="false">Web & tools</button></div><div id="projects" class="project-grid"></div><details class="archive"><summary>Explore early web projects <span>＋</span></summary><div class="archive-grid"><a href="https://github.com/riteshyadav-345/AmazonClone" target="_blank" rel="noopener">E-commerce practice project ↗</a><a href="https://github.com/riteshyadav-345/ToDoList" target="_blank" rel="noopener">To-do list ↗</a><a href="https://github.com/riteshyadav-345/RPSgame" target="_blank" rel="noopener">Rock paper scissors ↗</a><a href="https://github.com/riteshyadav-345/WanderLustTravels" target="_blank" rel="noopener">Travel website ↗</a></div></details></section>
-<section id="about" class="section shell"><div class="section-heading"><div><span class="kicker">02 / ABOUT</span><h2>Behind the <em>code.</em></h2></div><p>Curiosity is the starting point. Building is how I learn.</p></div><div class="bento"><article class="panel story"><span class="mini-label">THE HUMAN</span><h3>Hi, I'm Ritesh<span class="accent">.</span></h3><p>I'm a B.Tech Information Technology student exploring the intersection of AI and software. My journey began with web development and grew into data structures, machine learning and generative AI. I enjoy taking an idea from a rough sketch to a working application.</p><a class="text-link" href="#contact">Let's connect ↗</a></article><article class="panel focus"><span class="mini-label">CURRENT FOCUS</span><div class="orb"></div><h3>AI that works.</h3><p>RAG, AI agents and deployment are on my learning roadmap.</p></article><article class="panel edu"><span class="mini-label">EDUCATION</span><strong>3rd year</strong><h3>B.Tech · IT</h3><p>Learning by building, one project at a time.</p></article><article class="panel code-panel"><div class="terminal-top"><span class="dots">● ● ●</span><span>ritesh.py</span></div><pre><span class="purple">class</span> Ritesh:
-  curiosity = <span class="green">True</span>
-  interests = [<span class="cyan">"AI"</span>, <span class="cyan">"DSA"</span>, <span class="cyan">"Dev"</span>]
-  mindset = <span class="green">"Always learning"</span></pre></article></div></section>
-<section id="skills" class="section shell"><div class="section-heading"><div><span class="kicker">03 / TOOLKIT</span><h2>My <em>stack.</em></h2></div><p>Tools I use to explore, prototype and build.</p></div><div class="skill-grid" id="skills-grid"></div><div class="journey"><div><span class="kicker">THE JOURNEY</span><h3>Learning never stops.</h3></div><ol><li><strong>Web foundations</strong><span>HTML, CSS, JavaScript and responsive applications.</span></li><li><strong>Problem solving</strong><span>C++ and data structures & algorithms.</span></li><li><strong>Machine learning & GenAI</strong><span>Model workflows, Python and intelligent apps.</span></li><li><strong>Next up</strong><span>RAG, agent orchestration, MLOps and deployment.</span></li></ol></div></section>
-<section id="lab" class="section shell"><div class="section-heading"><div><span class="kicker">04 / INTERACTIVE LAB</span><h2>Don't just look. <em>Try it.</em></h2></div><p>Small, working experiments in algorithms and portfolio discovery.</p></div><div class="lab-grid"><article class="panel lab-card"><span class="mini-label">ALGORITHM / KNN</span><h3>Classify a point</h3><p>Click inside the chart. K-nearest neighbors predicts the class using the closest sample points.</p><canvas id="knn" width="500" height="250" tabindex="0" aria-label="Interactive KNN plot; click or use arrow keys to choose a point"></canvas><div class="lab-controls"><label for="k">Neighbors: <output id="k-value">3</output></label><input id="k" type="range" min="1" max="9" step="2" value="3"></div><p id="prediction" class="result" aria-live="polite">Choose a point to classify.</p></article><article class="panel lab-card terminal"><div class="terminal-top"><span class="dots">● ● ●</span><span>ritx@portfolio:~</span></div><h3>Developer terminal</h3><div class="terminal-log" id="terminal-log" aria-live="polite"><p>Welcome to RITX OS. Enter <span class="cyan">help</span> to explore.</p></div><form id="terminal-form"><label class="sr-only" for="terminal-input">Terminal command</label><span class="green">❯</span><input id="terminal-input" autocomplete="off" placeholder="type a command..."><button type="submit" aria-label="Run command">↵</button></form><div class="terminal-shortcuts"><button data-command="help">help</button><button data-command="projects">projects</button><button data-command="skills">skills</button><button data-command="clear">clear</button></div></article></div></section>
-<section id="activity" class="section shell"><div class="section-heading"><div><span class="kicker">05 / DEVELOPER ACTIVITY</span><h2>Always <em>shipping.</em></h2></div><p>Public GitHub activity, directly from my profile when available.</p></div><div class="activity-grid"><article class="panel"><div class="activity-head"><div><span class="mini-label">GITHUB</span><h3>@riteshyadav-345</h3></div><a class="text-link" href="https://github.com/riteshyadav-345" target="_blank" rel="noopener">Profile ↗</a></div><div class="stats"><div><strong id="repos">—</strong><span>Public repos</span></div><div><strong id="followers">—</strong><span>Followers</span></div></div><p id="github-status" aria-live="polite">Loading public GitHub data…</p><div id="recent-repos"></div></article><article class="panel"><span class="mini-label">PROBLEM SOLVING</span><h3>Practice, repeat, improve.</h3><p>DSA Practice Tracker documents structured practice and revision. Explore the workspace to see the tools I've built for learning algorithms.</p><a class="button secondary" href="https://ritx-dsa-practice.pointytruffle16.chatgpt.site/" target="_blank" rel="noopener">Open DSA Tracker ↗</a></article></div></section>
-<section id="credentials" class="section shell"><div class="section-heading"><div><span class="kicker">06 / LEARNING</span><h2>Credentials<span class="accent">.</span></h2></div><p>Highlights from my learning journey.</p></div><div class="credentials-grid" id="certificates"></div></section>
-<section id="contact" class="section shell"><div class="contact-panel"><div><span class="kicker">07 / CONTACT</span><h2>Let's build<br>something <em>good.</em></h2><p>Have an interesting idea, internship opportunity or a project to discuss? I'd love to hear from you.</p><a class="email-link" href="mailto:ritesh7107@gmail.com">ritesh7107@gmail.com ↗</a><button class="text-link" id="copy-email">Copy email</button></div><form id="contact-form"><label for="contact-name">Your name</label><input id="contact-name" name="name" autocomplete="name" required placeholder="Jane Doe"><label for="contact-email">Email</label><input id="contact-email" type="email" name="email" autocomplete="email" required placeholder="jane@example.com"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="4" required placeholder="Tell me about your idea…"></textarea><button class="button primary" type="submit">Open email draft ↗</button><small>Opens your email app; nothing is sent automatically.</small></form></div></section>
-</main>
-<footer class="footer shell"><div><a class="brand" href="#home"><span class="brand-mark">R<span>·</span></span> RITX<span class="accent">.</span></a><p>Built with curiosity by Ritesh Yadav.</p></div><div class="footer-links"><a href="https://github.com/riteshyadav-345" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/ritesh-yadav-345x" target="_blank" rel="noopener">LinkedIn ↗</a><button id="recruiter" aria-pressed="false">Recruiter mode</button><a href="#home">Back to top ↑</a></div><small>© <span id="year"></span> Ritesh Yadav</small></footer>
-<button class="assistant-launch" id="assistant-open" aria-label="Open portfolio assistant"><span>✦</span> Ask RITX</button>
-<dialog id="modal" aria-labelledby="modal-title"><div class="dialog-header"><h2 id="modal-title"></h2><button class="icon-btn" data-close="modal" aria-label="Close dialog">×</button></div><div id="modal-body"></div></dialog>
-<dialog id="command-dialog" aria-labelledby="command-title"><div class="dialog-header"><h2 id="command-title">Go anywhere</h2><button class="icon-btn" data-close="command-dialog" aria-label="Close command menu">×</button></div><label class="sr-only" for="command-search">Search actions</label><input id="command-search" placeholder="Search pages or actions…" autocomplete="off"><div id="command-results"></div><small>Esc to close · Ctrl/⌘ + K to open</small></dialog>
-<dialog id="assistant-dialog" aria-labelledby="assistant-title"><div class="dialog-header"><div><h2 id="assistant-title">Ask RITX</h2><small>Local portfolio knowledge assistant · no external AI API</small></div><button class="icon-btn" data-close="assistant-dialog" aria-label="Close assistant">×</button></div><div class="chat-log" id="chat-log" aria-live="polite"><p class="bot">Hey! Ask about Ritesh's projects, skills, education or contact details.</p></div><div class="assistant-options"><button data-ask="What projects have you built?">Projects</button><button data-ask="What skills do you use?">Skills</button><button data-ask="How can I contact you?">Contact</button></div><form id="chat-form"><label class="sr-only" for="chat-input">Ask a question</label><input id="chat-input" required placeholder="Ask a question…"><button type="submit" class="button primary">Send</button></form></dialog>
-<div id="toast" role="status" aria-live="polite"></div>
-</body></html>
+ -->
+
+        
+  <section class="skills-showcase">
+    <ul class="skills-showcase__list">
+      <li class="skills-showcase__list-item"><i class="devicon-html5-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-css3-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-javascript-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-react-original"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-cplusplus-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-nodejs-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-git-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-c-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-python-plain"></i></li>
+      <!-- Duplicate for seamless scroll -->
+      <li class="skills-showcase__list-item"><i class="devicon-html5-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-css3-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-javascript-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-react-original"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-cplusplus-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-nodejs-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-git-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-c-plain"></i></li>
+      <li class="skills-showcase__list-item"><i class="devicon-python-plain"></i></li>
+    </ul>
+  </section>
+  <section id="projects" class="projects main-section">
+    <div class="main-container">
+      <h1 class="heading-primary projects__heading-primary projects-heading-fancy">
+        <span class="projects-heading-bar"></span>
+        <span class="heading-primary__sm">Projects 🛠️</span>
+        <span class="heading-primary__main">Here you will find some of the projects that I created with the project details</span>
+      </h1>
+      
+      <div class="main-section__content">
+        <div class="projects__list">
+          <div class="projects__list-item">
+            <div class="projects__list-item-count">
+              <span class="projects__list-item-count-num"> 1 </span>
+              <span class="projects__list-item-count-line"> </span>
+              <span class="projects__list-item-count-end-dot"> </span>
+            </div>
+            <div class="projects__list-item-details">
+              <div class="amazon-card-mockup">
+                <div class="amazon-card-header">
+                  <span class="amazon-logo-text">amazon<span class="amazon-logo-smile">.in</span></span>
+                </div>
+                <div class="amazon-card-body">
+                  <div class="amazon-card-screenshot">
+                    <img src="assets/amaz.webp" alt="Amazon Clone Screenshot" />
+                  </div>
+                  <div class="amazon-card-info">
+                    <h3>Amazon Clone Website</h3>
+                    <p>A full-featured e-commerce clone inspired by Amazon, built with modern web technologies. Features product listings, cart, authentication, and more.</p>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- <button class="btn btn-theme projects__btn-theme">
+                Live Link
+              </button>
+              <button class="btn btn-inv projects__btn-inv">Code Link</button> -->
+              <a href="https://riteshyadav-345.github.io/AmazonClone/" target="_blank" rel="noopener noreferrer" class="btn btn-theme projects__btn-theme">
+                Live Link</a>
+              <a href="https://github.com/riteshyadav-345/AmazonClone" target="_blank" rel="noopener noreferrer" class="btn btn-inv projects__btn-inv">
+              Code Link</a>
+            </div>
+          </div>
+          <div class="projects__list-item projects__list-item--inv">
+            <div class="projects__list-item-details">
+              <div class="amazon-card-mockup">
+                <div class="amazon-card-header">
+                  <span class="amazon-logo-text">To Do <span class="amazon-logo-smile">List</span></span>
+                </div>
+                <div class="amazon-card-body">
+                  <div class="amazon-card-screenshot">
+                    <img src="assets/todo.jpg" alt="To Do List Screenshot" />
+                  </div>
+                  <div class="amazon-card-info">
+                    <h3>To Do List </h3>
+                    <p>A productivity web app to manage daily tasks, add, edit, and delete todos, and track your progress efficiently with a clean UI.</p>
+                  </div>
+                </div>
+              </div>
+              
+               <a href="https://riteshyadav-345.github.io/ToDoList/" target="_blank" rel="noopener noreferrer" class="btn btn-theme projects__btn-theme">
+    Live Link
+  </a>
+  <a href="https://github.com/riteshyadav-345/ToDoListPage" target="_blank" rel="noopener noreferrer" class="btn btn-inv projects__btn-inv">
+    Code Link
+  </a>
+            </div>
+          </div>
+          <div class="projects__list-item">
+            <div class="projects__list-item-count">
+              <span class="projects__list-item-count-num"> 3 </span>
+              <span class="projects__list-item-count-line"> </span>
+              <span class="projects__list-item-count-end-dot"> </span>
+            </div>
+            <div class="projects__list-item-details">
+              <div class="amazon-card-mockup">
+                <div class="amazon-card-header">
+                  <span class="amazon-logo-text">Rock Paper <span class="amazon-logo-smile">Scissors</span></span>
+                </div>
+                <div class="amazon-card-body">
+                  <div class="amazon-card-screenshot">
+                    <img src="assets/rps1.jpg" alt="Rock Paper Scissors Screenshot" />
+                  </div>
+                  <div class="amazon-card-info">
+                    <h3>Rock Paper Scissors Game</h3>
+                    <p>A classic Rock Paper Scissors game built for the web. Play against the computer with smooth animations and score tracking.</p>
+                  </div>
+                </div>
+              </div>
+              <!-- <button class="btn btn-theme projects__btn-theme">Live Link</button>
+              <button class="btn btn-inv projects__btn-inv">Code Link</button> -->
+               <a href="https://riteshyadav-345.github.io/RPSgame/" target="_blank" rel="noopener noreferrer" class="btn btn-theme projects__btn-theme">
+    Live Link
+  </a>
+  <a href="https://github.com/riteshyadav-345/RPSgame" target="_blank" rel="noopener noreferrer" class="btn btn-inv projects__btn-inv">
+    Code Link
+  </a>
+            </div>
+          </div>
+          <div class="projects__list-item projects__list-item--inv">
+            <div class="projects__list-item-details">
+              <div class="amazon-card-mockup">
+                <div class="amazon-card-header">
+                  <span class="amazon-logo-text">Travel <span class="amazon-logo-smile">Agency</span></span>
+                </div>
+                <div class="amazon-card-body">
+                  <div class="amazon-card-screenshot">
+                    <img src="assets/travel.webp" alt="Mock Project Screenshot" />
+                  </div>
+                  <div class="amazon-card-info">
+                    <h3>Wanderlust Travel Agency</h3>
+                    <p>A modern, responsive travel booking website designed to make trip planning effortless.
+                       Features destination galleries,booking systems, packages and user reviews.</p>
+                  </div>
+                </div>
+              </div>
+               <a href="https://riteshyadav-345.github.io/WanderLustTravels/" target="_blank" rel="noopener noreferrer" class="btn btn-theme projects__btn-theme">
+    Live Link
+  </a>
+  <a href="https://riteshyadav-345.github.io/WanderLustTravels/" target="_blank" rel="noopener noreferrer" class="btn btn-inv projects__btn-inv">
+    Code Link
+  </a>
+            </div>
+            <div class="projects__list-item-count">
+              <span class="projects__list-item-count-num"> 4 </span>
+              <span class="projects__list-item-count-line"> </span>
+              <span class="projects__list-item-count-end-dot"> </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+      <!-- Certificates section moved after Projects section -->
+        <section id="certifications" class="certificates main-section">
+          <div class="main-container">
+            <h2 class="heading-secondary certificates-heading-cool">
+              <span class="certificates-heading-main">Certificates <span class="certificates-heading-emoji">📜</span></span>
+              <span class="certificates-heading-sub">Proud moments and achievements along my learning journey.</span>
+            </h2>
+
+              <div class="certificates-list">
+        <div class="certificate-card" tabindex="0" role="button" onclick="openCertificateModal('assets/tech.jpg','Dell Technology Job Simulation')">
+          <img src="assets/tech.jpg" alt="Certificate 1" class="certificate-img" />
+          <div class="certificate-title"><h2>Delloite Technology</h2></div>
+        </div>
+        <div class="certificate-card" tabindex="0" role="button" onclick="openCertificateModal('assets/oracle.jpg', 'AI Foundation')">
+          <img src="assets/oracle.jpg" alt="Certificate 2" class="certificate-img" />
+          <div class="certificate-title"><h2>AI Foundation</h2></div>
+        </div>
+        <div class="certificate-card" tabindex="0" role="button" onclick="openCertificateModal('assets/js.jpg', 'JavaScript Mastery')">
+          <img src="assets/js.jpg" alt="Certificate 3" class="certificate-img" />
+          <div class="certificate-title"><h2>JavaScript Mastery</h2></div>
+        </div>
+        <div class="certificate-card" tabindex="0" role="button" onclick="openCertificateModal('assets/cyber.jpg', 'Cybersecurity Awareness')">
+          <img src="assets/cyber.jpg" alt="Certificate 3" class="certificate-img" />
+          <div class="certificate-title"><h2>Cyber Security</h2></div>
+        </div>
+      </div>
+
+      
+    </div>
+  </section>
+
+  <section id="contact" class="contact main-section">
+    <div class="main-container">
+      <h2 class="heading-secondary">
+        <span class="heading-secondary__sm"> Contact 📞</span>
+        <span class="heading-secondary__main"> Feel free to Contact me by submitting the form below and I will get back to you as soon as possible</span>
+      </h2>
+      <div class="main-section__content">
+        <div class="contact__form-cont">
+          <form class="contact__form" id="contact-form">
+            <div class="contact__form-field">
+              <label for="contact-name" class="contact__form-field-label">Name</label>
+              <input placeholder="Enter Your Name" id="contact-name" name="name" type="text" required class="contact__form-field-input" />
+            </div>
+            <div class="contact__form-field">
+              <label for="contact-email" class="contact__form-field-label">Email</label>
+              <input placeholder="Enter Your Email" id="contact-email" name="email" type="email" required class="contact__form-field-input" />
+            </div>
+            <div class="contact__form-field">
+              <label for="contact-message" class="contact__form-field-label">Message</label>
+              <textarea placeholder="Enter Your Message" name="message" id="contact-message" required cols="30" rows="10"
+                class="contact__form-field-input"></textarea>
+            </div>
+            <button type="submit" class="contact__form-submit">Submit</button>
+            
+          </form>
+          <div class="contact__form-visual"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="main-footer">
+    <div class="main-footer__upper">
+      <div class="main-container">
+        <ul class="main-footer__links">
+          <li class="main-footer__link">
+            <a href="./index.html">Home</a>
+          </li>
+          <li class="main-footer__link">
+            <a href="./index.html#about">About</a>
+          </li>
+          <li class="main-footer__link">
+            <a href="./index.html#projects">Projects</a>
+          </li>
+          <li class="main-footer__link">
+            <a href="./index.html#contact">Contact</a>
+          </li>
+        </ul>
+        <div class="main-footer__mid-line"></div>
+        <div class="main-footer__socials">
+          <a href="https://github.com/riteshyadav-345" target="_blank" rel="noopener" class="main-footer__social-link" aria-label="GitHub"><i class="devicon-github-original"></i></a>
+          <span class="main-footer__social-link unavailable" aria-label="instagram link not configured" title="instagram link not configured">◎</span>
+          <span class="main-footer__social-link unavailable" aria-label="twitter link not configured" title="twitter link not configured">𝕏</span>
+          <a href="https://www.linkedin.com/in/ritesh-yadav-345x" target="_blank" rel="noopener" class="main-footer__social-link" aria-label="LinkedIn"><i class="devicon-linkedin-plain"></i></a>
+          <span class="main-footer__social-link unavailable" aria-label="pinterest link not configured" title="pinterest link not configured">℘</span>
+        </div>
+      </div>
+    </div>
+    <div class="main-footer__bottom">
+      <div class="main-container">
+        <p class="main-footer__bottom-txt">
+          <script>document.write(new Date().getFullYear())</script>. Made with 💗 by <a>Ritesh Yadav</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <script src="./script.js" defer></script>
+  
+  
+   
+   
+<!-- Certificate Modal -->
+<div id="certificateModal" class="certificate-modal" role="dialog" aria-modal="true" aria-labelledby="certificateModalTitle" hidden>
+  <div class="certificate-modal-content">
+    <button class="certificate-modal-close" aria-label="Close certificate">&times;</button>
+    <img id="certificateModalImage" class="certificate-modal-image" alt="Certificate">
+    <div id="certificateModalTitle" class="certificate-modal-title"></div>
+  </div>
+</div>
+
+</body>
+</html>
